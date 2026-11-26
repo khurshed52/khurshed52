@@ -16,10 +16,6 @@
 ---
 
 
-[![Portfolio](https://img.shields.io/badge/Portfolio-2563EB?style=for-the-badge&logo=vercel&logoColor=white)](https://www.khurshedkhan.dev/)
-[![Email](https://img.shields.io/badge/Email-EA4335?style=for-the-badge&logo=gmail&logoColor=white)](mailto:khurshedkhan52@gmail.com)
-![Open to Work](https://img.shields.io/badge/Open_to_Work-238636?style=for-the-badge)
-
 ## About Me
 
 I'm a Senior Frontend & Full-Stack Developer with 9+ years
