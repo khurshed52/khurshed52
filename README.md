@@ -1,9 +1,20 @@
 
-# Hi, I'm Khurshed Khan 👋
+<p align="center">
+  <img src="./banner.png" alt="Khurshed Khan - Senior Frontend & Full-Stack Developer" width="100%" />
+</p>
 
-### Senior Frontend & Full-Stack Developer | 9+ Years of Experience
+<p align="center">
+  <a href="https://www.khurshedkhan.dev/">
+    <img src="https://img.shields.io/badge/PORTFOLIO-2563EB?style=for-the-badge&logo=vercel&logoColor=white" />
+  </a>
+  <a href="mailto:khurshedkhan52@gmail.com">
+    <img src="https://img.shields.io/badge/EMAIL-EA4335?style=for-the-badge&logo=gmail&logoColor=white" />
+  </a>
+  <img src="https://img.shields.io/badge/OPEN_TO-OPPORTUNITIES-238636?style=for-the-badge" />
+</p>
 
-📍 Dubai, United Arab Emirates
+---
+
 
 [![Portfolio](https://img.shields.io/badge/Portfolio-2563EB?style=for-the-badge&logo=vercel&logoColor=white)](https://www.khurshedkhan.dev/)
 [![Email](https://img.shields.io/badge/Email-EA4335?style=for-the-badge&logo=gmail&logoColor=white)](mailto:khurshedkhan52@gmail.com)
