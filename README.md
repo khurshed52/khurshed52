@@ -1,7 +1,9 @@
 
+
 <p align="center">
-  <img src="./banner.png" alt="Khurshed Khan - Senior Frontend & Full-Stack Developer" width="100%" />
+  <img src="./Khurshed%20Khan_%20Neon%20Developer%20Universe.png" alt="Khurshed Khan - Senior Frontend & Full-Stack Developer" width="100%" />
 </p>
+
 
 <p align="center">
   <a href="https://www.khurshedkhan.dev/">
